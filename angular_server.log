@@ -1,0 +1,132 @@
+
+> ciee-platform@0.0.0 start
+> ng serve
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names                          |  Raw size
+main.js             | main                           |  17.01 kB |
+chunk-PZ5AY32C.js   | -                              | 234 bytes |
+styles.css          | styles                         |  96 bytes |
+
+                    | Initial total                  |  17.34 kB
+
+Lazy chunk files    | Names                          |  Raw size
+chunk-Z4BIB7D5.js   | call-room-component            |  30.14 kB |
+chunk-EGXSRMNM.js   | feedback-form-component        |  19.45 kB |
+chunk-4Y6RBRJ7.js   | overview-component             |  17.96 kB |
+chunk-QZ6PU4ON.js   | feedback-viewer-component      |  17.29 kB |
+chunk-MSWF3T7I.js   | feedback-list-component        |  13.84 kB |
+chunk-6VLLDSJ5.js   | feedback-detail-component      |  12.98 kB |
+chunk-WGRMLXLU.js   | schedule-list-component        |  11.79 kB |
+chunk-6JOKSBQE.js   | schedule-form-component        |  10.95 kB |
+chunk-FM7ZCX6S.js   | transcription-viewer-component |  10.86 kB |
+chunk-2IRLMCC7.js   | -                              |   4.97 kB |
+chunk-O57BZYP6.js   | -                              |   4.15 kB |
+chunk-4NNXDRIT.js   | -                              |   3.20 kB |
+chunk-45BAVSNU.js   | -                              |   2.26 kB |
+
+Application bundle generation complete. [3.904 seconds] - 2026-02-20T03:00:32.453Z
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  ➜  Local:   http://localhost:4200/
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names              | Raw size
+main.js             | main               | 17.01 kB |
+
+Lazy chunk files    | Names              | Raw size
+chunk-VOTFLXYO.js   | overview-component | 17.73 kB |
+
+Application bundle generation complete. [0.683 seconds] - 2026-02-20T03:06:26.129Z
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names                     | Raw size
+main.js             | main                      | 17.01 kB |
+
+Lazy chunk files    | Names                     | Raw size
+chunk-OTTWNIZ4.js   | feedback-viewer-component | 22.24 kB |
+chunk-BVLVDCUE.js   | overview-component        |  5.97 kB |
+
+Application bundle generation complete. [0.268 seconds] - 2026-02-20T03:06:29.393Z
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names                     | Raw size
+main.js             | main                      | 17.01 kB |
+
+Lazy chunk files    | Names                     | Raw size
+chunk-VOTFLXYO.js   | overview-component        | 17.73 kB |
+chunk-QZ6PU4ON.js   | feedback-viewer-component | 17.29 kB |
+chunk-2IRLMCC7.js   | -                         |  4.97 kB |
+
+Application bundle generation complete. [0.348 seconds] - 2026-02-20T03:07:39.856Z
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names              | Raw size
+main.js             | main               | 17.01 kB |
+
+Lazy chunk files    | Names              | Raw size
+chunk-4Y6RBRJ7.js   | overview-component | 17.96 kB |
+
+Application bundle generation complete. [0.200 seconds] - 2026-02-20T03:07:43.889Z
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names              | Raw size
+main.js             | main               | 17.01 kB |
+
+Lazy chunk files    | Names              | Raw size
+chunk-7JB4N5VO.js   | overview-component | 10.32 kB |
+
+Application bundle generation complete. [0.354 seconds] - 2026-02-20T03:09:15.961Z
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names              | Raw size
+main.js             | main               | 17.01 kB |
+
+Lazy chunk files    | Names              | Raw size
+chunk-WVVWW6HW.js   | overview-component | 10.30 kB |
+
+Application bundle generation complete. [0.192 seconds] - 2026-02-20T03:10:46.953Z
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names              | Raw size
+main.js             | main               | 17.01 kB |
+
+Lazy chunk files    | Names              | Raw size
+chunk-SWDUKJOF.js   | overview-component | 17.94 kB |
+
+Application bundle generation complete. [0.406 seconds] - 2026-02-20T03:11:52.428Z
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names                          | Raw size
+main.js             | main                           | 17.01 kB |
+
+Lazy chunk files    | Names                          | Raw size
+chunk-R2TCAE3U.js   | feedback-form-component        | 19.41 kB |
+chunk-UB4UJDRY.js   | feedback-viewer-component      | 17.25 kB |
+chunk-FCQYTHQV.js   | feedback-list-component        | 13.84 kB |
+chunk-ZC5PPTZA.js   | feedback-detail-component      | 12.98 kB |
+chunk-45RXWQUR.js   | schedule-list-component        | 11.79 kB |
+chunk-BK3JEV4Q.js   | schedule-form-component        | 10.95 kB |
+chunk-254C5D2X.js   | transcription-viewer-component | 10.83 kB |
+chunk-O26FHSLI.js   | -                              |  3.11 kB |
+chunk-IJ3ANFIE.js   | -                              |  2.21 kB |
+
+Application bundle generation complete. [0.328 seconds] - 2026-02-20T03:14:12.855Z
+
+Page reload sent to client(s).
