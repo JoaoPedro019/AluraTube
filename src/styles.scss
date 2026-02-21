@@ -1,0 +1,14 @@
+@import "primeicons/primeicons.css";
+
+body {
+    margin: 0;
+    font-family: var(--p-font-family);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: var(--p-content-background);
+    color: var(--p-content-color);
+}
+
+* {
+    box-sizing: border-box;
+}

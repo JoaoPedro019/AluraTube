@@ -1,0 +1,39 @@
+
+> ciee-feedback-platform@0.0.0 start
+> ng serve
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names           | Raw size
+main.js             | main            | 17.83 kB |
+styles.css          | styles          | 16.36 kB |
+chunk-CZJLB7T5.js   | -               |  1.08 kB |
+
+                    | Initial total   | 35.27 kB
+
+Lazy chunk files    | Names           | Raw size
+chunk-RVBJOO2Q.js   | call-room       | 32.52 kB |
+chunk-ZT6U3TWF.js   | feedback-viewer | 19.82 kB |
+chunk-OW6S3NC6.js   | feedback-form   | 16.58 kB |
+chunk-SAEGKPIU.js   | overview        | 16.04 kB |
+chunk-HNLWEYZH.js   | feedback-list   | 10.32 kB |
+chunk-2XHSSU62.js   | schedule-list   |  8.74 kB |
+chunk-RQZ5KXXU.js   | schedule-form   |  8.22 kB |
+chunk-HGZU5JK5.js   | -               |  5.40 kB |
+chunk-KAFKXY47.js   | -               |  4.55 kB |
+chunk-HXPXYOTR.js   | recording-list  |  4.42 kB |
+chunk-VC5MKAHJ.js   | -               |  2.06 kB |
+
+Application bundle generation complete. [4.792 seconds] - 2026-02-21T00:55:23.582Z
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  ➜  Local:   http://localhost:4200/
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 18.10 kB |
+
+Application bundle generation complete. [2.066 seconds] - 2026-02-21T01:01:16.614Z
+
+Page reload sent to client(s).
