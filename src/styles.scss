@@ -1,0 +1,28 @@
+@import "primeicons/primeicons.css";
+@import "primeflex/primeflex.css";
+
+$primaryColor: #004d99;
+$secondaryColor: #007bff;
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  background-color: var(--surface-ground);
+  color: var(--text-color);
+}
+
+.layout-wrapper {
+  display: flex;
+  min-height: 100vh;
+}
+
+.layout-content-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.layout-content {
+  padding: 2rem;
+  flex: 1;
+}
