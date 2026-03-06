@@ -1,0 +1,30 @@
+
+> ciee-platform@0.0.0 start
+> ng serve
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names                     |  Raw size
+styles.css          | styles                    | 464.78 kB |
+main.js             | main                      |  21.50 kB |
+chunk-SG2LYVAH.js   | -                         | 894 bytes |
+
+                    | Initial total             | 487.17 kB
+
+Lazy chunk files    | Names                     |  Raw size
+chunk-CLLFQX4A.js   | dashboard-component       |  31.94 kB |
+chunk-DGJHFU2M.js   | feedback-viewer-component |  27.67 kB |
+chunk-WKR76GM3.js   | call-room-component       |  23.93 kB |
+chunk-O6WFCBBD.js   | feedback-form-component   |  22.94 kB |
+chunk-4OGRZQLG.js   | feedback-detail-component |  17.65 kB |
+chunk-DJ23ZF25.js   | schedule-list-component   |  14.01 kB |
+chunk-LS55IYOI.js   | feedback-list-component   |  11.89 kB |
+chunk-JUM5EJJA.js   | -                         |   4.57 kB |
+chunk-Y7C5O4BK.js   | -                         |   2.90 kB |
+chunk-LWBCI5WV.js   | -                         |   2.25 kB |
+
+Application bundle generation complete. [4.503 seconds] - 2026-03-06T00:36:24.717Z
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  ➜  Local:   http://localhost:4200/
