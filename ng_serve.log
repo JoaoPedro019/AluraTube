@@ -1,0 +1,17 @@
+
+> ciee-platform@0.0.0 start
+> ng serve
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names         |  Raw size
+styles.css          | styles        | 464.61 kB |
+main.js             | main          |  88.54 kB |
+
+                    | Initial total | 553.15 kB
+
+Application bundle generation complete. [3.530 seconds] - 2026-03-18T00:42:16.938Z
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  ➜  Local:   http://localhost:4200/
