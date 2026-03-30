@@ -1,0 +1,130 @@
+
+> ciee-platform@0.0.0 start
+> ng serve
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names           |  Raw size
+styles.css          | styles          | 464.61 kB |
+main.js             | main            |  18.06 kB |
+chunk-CZJLB7T5.js   | -               |   1.08 kB |
+
+                    | Initial total   | 483.74 kB
+
+Lazy chunk files    | Names           |  Raw size
+chunk-YUEGMF4X.js   | feedback-form   |  17.86 kB |
+chunk-YPOH7Z6G.js   | feedback-viewer |  17.44 kB |
+chunk-5XILFV6K.js   | overview        |  14.10 kB |
+chunk-27HLQFBG.js   | call-room       |  11.88 kB |
+chunk-UZFOCYKL.js   | schedule-list   |   9.31 kB |
+chunk-VKNUYIST.js   | -               |   3.94 kB |
+chunk-2ZIQKDJZ.js   | -               |   2.85 kB |
+
+Application bundle generation complete. [4.472 seconds] - 2026-03-30T00:23:47.397Z
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  ➜  Local:   http://localhost:4200/
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 17.95 kB |
+
+Application bundle generation complete. [0.736 seconds] - 2026-03-30T00:33:15.502Z
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Application bundle generation failed. [0.219 seconds] - 2026-03-30T00:33:18.773Z
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2300: Duplicate identifier 'Component'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/video-call/call-room/call-room.ts:1:9:
+[37m      1 │ import { [32mComponent[37m, ElementRef, OnDestroy, OnInit, ViewChild } from...
+        ╵          [32m~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2300: Duplicate identifier 'ElementRef'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/video-call/call-room/call-room.ts:1:20:
+[37m      1 │ import { Component, [32mElementRef[37m, OnDestroy, OnInit, ViewChild } from...
+        ╵                     [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2300: Duplicate identifier 'OnDestroy'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/video-call/call-room/call-room.ts:1:32:
+[37m      1 │ ...rt { Component, ElementRef, [32mOnDestroy[37m, OnInit, ViewChild } from ...
+        ╵                                [32m~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2300: Duplicate identifier 'ViewChild'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/video-call/call-room/call-room.ts:1:51:
+[37m      1 │ ...t, ElementRef, OnDestroy, OnInit, [32mViewChild[37m } from '@angular/core';
+        ╵                                      [32m~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS1206: Decorators are not valid here.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/video-call/call-room/call-room.ts:7:0:
+[37m      7 │ [32m@[37mComponent({
+        ╵ [32m^[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2300: Duplicate identifier 'Component'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/video-call/call-room/call-room.ts:51:9:
+[37m      51 │ import { [32mComponent[37m, ElementRef, OnDestroy, AfterViewInit, ViewChil...
+         ╵          [32m~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2300: Duplicate identifier 'ElementRef'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/video-call/call-room/call-room.ts:51:20:
+[37m      51 │ import { Component, [32mElementRef[37m, OnDestroy, AfterViewInit, ViewChil...
+         ╵                     [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2300: Duplicate identifier 'OnDestroy'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/video-call/call-room/call-room.ts:51:32:
+[37m      51 │ ...t { Component, ElementRef, [32mOnDestroy[37m, AfterViewInit, ViewChild ...
+         ╵                               [32m~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2300: Duplicate identifier 'ViewChild'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/video-call/call-room/call-room.ts:51:58:
+[37m      51 │ ...ntRef, OnDestroy, AfterViewInit, [32mViewChild[37m } from '@angular/core';
+         ╵                                     [32m~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG2007: Class is using Angular features but is not decorated. Please add an explicit Angular decorator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/video-call/call-room/call-room.ts:53:13:
+[37m      53 │ export class [32mCallRoomComponent[37m implements AfterViewInit, OnDestroy {
+         ╵              [32m~~~~~~~~~~~~~~~~~[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names           |  Raw size
+styles.css          | styles          | 464.61 kB |
+main.js             | main            |  17.95 kB |
+chunk-CZJLB7T5.js   | -               |   1.08 kB |
+
+                    | Initial total   | 483.63 kB
+
+Lazy chunk files    | Names           |  Raw size
+chunk-YUEGMF4X.js   | feedback-form   |  17.86 kB |
+chunk-YPOH7Z6G.js   | feedback-viewer |  17.44 kB |
+chunk-5XILFV6K.js   | overview        |  14.10 kB |
+chunk-FMNOYRV5.js   | call-room       |  11.89 kB |
+chunk-UZFOCYKL.js   | schedule-list   |   9.31 kB |
+chunk-VKNUYIST.js   | -               |   3.94 kB |
+chunk-2ZIQKDJZ.js   | -               |   2.85 kB |
+
+Application bundle generation complete. [0.400 seconds] - 2026-03-30T00:33:46.347Z
+
+Page reload sent to client(s).
