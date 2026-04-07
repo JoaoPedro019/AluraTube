@@ -1,0 +1,44 @@
+
+> ciee-platform@0.0.0 start
+> ng serve
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names              |  Raw size
+styles.css          | styles             | 464.61 kB |
+main.js             | main               |  14.45 kB |
+chunk-CZJLB7T5.js   | -                  |   1.08 kB |
+
+                    | Initial total      | 480.13 kB
+
+Lazy chunk files    | Names              |  Raw size
+chunk-O7SAQ2VB.js   | feedback-viewer    |  21.61 kB |
+chunk-GQCTFPYY.js   | feedback-form      |  16.34 kB |
+chunk-JMMNEXIV.js   | dashboard-overview |  15.48 kB |
+chunk-IHD4SAVK.js   | call-room          |  13.60 kB |
+chunk-AKACIHCW.js   | feedback-list      |  12.14 kB |
+chunk-7CUJLGMX.js   | schedule-form      |  10.83 kB |
+chunk-TXZF4A7U.js   | schedule-list      |  10.47 kB |
+chunk-J4POVG5N.js   | waiting-room       |   7.92 kB |
+chunk-ICRCFWOG.js   | -                  |   7.24 kB |
+chunk-GY4QYUDC.js   | -                  |   3.09 kB |
+chunk-2AOTCPOB.js   | -                  |   2.64 kB |
+chunk-RSJKSP77.js   | -                  |   2.52 kB |
+
+Application bundle generation complete. [4.210 seconds] - 2026-04-07T00:34:25.910Z
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+12:34:26 AM [vite] (client) Re-optimizing dependencies because vite config has changed
+  ➜  Local:   http://localhost:4200/
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         | Raw size
+main.js             | main          | 14.45 kB |
+
+Lazy chunk files    | Names         | Raw size
+chunk-IZYLGMSW.js   | feedback-form | 16.46 kB |
+
+Application bundle generation complete. [1.113 seconds] - 2026-04-07T00:37:14.682Z
+
+Component update sent to client(s).
