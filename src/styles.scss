@@ -1,0 +1,36 @@
+@import "primeicons/primeicons.css";
+@import "primeflex/primeflex.css";
+
+body {
+    margin: 0;
+    font-family: var(--font-family);
+    background-color: var(--surface-ground);
+    color: var(--text-color);
+}
+
+.layout-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.layout-main-container {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+    margin-top: 4rem; /* Header height */
+}
+
+.layout-sidebar {
+    width: 16rem;
+    height: 100%;
+    overflow-y: auto;
+    border-right: 1px solid var(--surface-border);
+    background-color: var(--surface-card);
+}
+
+.layout-content {
+    flex: 1;
+    padding: 2rem;
+    overflow-y: auto;
+}
