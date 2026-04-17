@@ -1,0 +1,59 @@
+
+> ciee-platform@0.0.0 start
+> ng serve
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names              |  Raw size
+styles.css          | styles             | 464.89 kB |
+main.js             | main               |  17.73 kB |
+chunk-SG2LYVAH.js   | -                  | 894 bytes |
+
+                    | Initial total      | 483.51 kB
+
+Lazy chunk files    | Names              |  Raw size
+chunk-6Q65EDFY.js   | feedback-routes    |  31.69 kB |
+chunk-UMJJ4S2M.js   | ai-feedback-routes |  19.01 kB |
+chunk-3EVLZNCS.js   | dashboard-routes   |  12.93 kB |
+chunk-7GFFJ2RM.js   | video-call-routes  |  12.50 kB |
+chunk-FMPRNGTD.js   | schedule-routes    |  12.33 kB |
+chunk-Q2CJGUIK.js   | -                  |   3.76 kB |
+
+Application bundle generation complete. [4.139 seconds] - 2026-04-17T00:48:05.343Z
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  ➜  Local:   http://localhost:4200/
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names           | Raw size
+main.js             | main            | 17.73 kB |
+
+Lazy chunk files    | Names           | Raw size
+chunk-5KTIVKDV.js   | schedule-routes | 12.48 kB |
+
+Application bundle generation complete. [1.009 seconds] - 2026-04-17T00:55:10.252Z
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names           | Raw size
+main.js             | main            | 17.73 kB |
+
+Lazy chunk files    | Names           | Raw size
+chunk-KOAOTNO7.js   | feedback-routes | 31.87 kB |
+
+Application bundle generation complete. [0.599 seconds] - 2026-04-17T00:55:14.665Z
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names            | Raw size
+main.js             | main             | 17.86 kB |
+
+Lazy chunk files    | Names            | Raw size
+chunk-MVOWOCFK.js   | recording-routes |  7.74 kB |
+
+Application bundle generation complete. [0.618 seconds] - 2026-04-17T00:55:25.865Z
+
+Page reload sent to client(s).
